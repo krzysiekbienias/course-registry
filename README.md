@@ -1,4 +1,4 @@
-# <project_name>
+# course-registry
 
 ## Class diagram
 
